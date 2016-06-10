@@ -1,5 +1,3 @@
-# Running automated tests
-
 This project by default uses [xUnit](https://github.com/xunit/xunit) as test runner framework.  
 As with all test frameworks a typical test will run inside the process of the test runner and not within SolidWorks.
 Because this makes calls to the SolidWorks API much slower, this project provides a SolidWorks addin (XUnit.Solidworks.Addin) that communicates with the xUnit test runner, executes tests and returns test results.
