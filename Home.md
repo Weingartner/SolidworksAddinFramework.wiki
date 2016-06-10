@@ -1,5 +1,3 @@
-# Welcome to the SolidWorksAddinFramework wiki
-
-## Index
+# Index
 
 [[Running automated tests|Running-automated-tests]]
