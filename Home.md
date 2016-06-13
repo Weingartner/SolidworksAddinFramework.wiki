@@ -1,1 +1,1 @@
-[[Running automated tests|Running-automated-tests]]
+### Welcome to the SolidWorksAddinFramework wiki
